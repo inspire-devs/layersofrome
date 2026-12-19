@@ -196,14 +196,20 @@ function Home() {
         <div className="container home-hero-copy">
           <p className="eyebrow">Rome is more than a destination</p>
           <h1>Every street holds<br />another <em>layer.</em></h1>
-          <p>Study abroad, teaching resources, and digital guides for educators, students, Roman enthusiasts, and tourists visiting Rome.</p>
+          <p>Explore Rome’s central role in world culture.</p>
           <div className="hero-actions"><Link className="button primary" to="/study-abroad/info">Study in Rome</Link><Link className="button text" to="/lesson-plans">Explore resources <Arrow /></Link></div>
         </div>
-        <p className="hero-caption">The city becomes the classroom.</p>
       </section>
       <section className="intro container">
         <p className="eyebrow">A living educational resource</p>
-        <div className="intro-grid"><h2>To understand Rome,<br />you have to look closer.</h2><div><p>Layers of Rome is both a study abroad program and an online educational resource for educators and tourists visiting Rome. Since its inception as a study abroad course over two decades ago, it has grown into a multifaceted curriculum resource platform.</p><p>Today, it is an open-source educational tool for educators, students, Roman enthusiasts, and tourists, bringing together lesson plans, interactive exhibits, map tours, and useful educational guides for exploring sites in Rome—both on site and in the classroom.</p></div></div>
+        <div className="intro-grid"><h2>To understand Rome, you have to look closer.</h2><div><p>Layers of Rome is both a study abroad program and an online educational resource for educators and tourists visiting Rome. Since its inception as a study abroad course over two decades ago, it has grown into a multifaceted curriculum resource platform.</p><p>Today, it is an open-source educational tool for educators, students, Roman enthusiasts, and tourists, bringing together lesson plans, interactive exhibits, map tours, and useful educational guides for exploring sites in Rome—both on site and in the classroom.</p></div></div>
+      </section>
+      <section className="presentation-section" aria-labelledby="program-presentation-title">
+        <div className="container presentation-heading"><div><p className="eyebrow">Layers of Rome presentation</p><h2 id="program-presentation-title">Discover the Program</h2></div><p>Explore the people, places, and educational work behind Layers of Rome in this interactive presentation.</p></div>
+        <IframeScrollGuard><div className="container presentation-frame">
+          <iframe title="Layers of Rome Presentation" src="https://sway.cloud.microsoft/s/806b4lPhCO6Xcruf/embed" width={760} height={500} sandbox="allow-forms allow-modals allow-orientation-lock allow-popups allow-same-origin allow-scripts" scrolling="no" loading="lazy" allowFullScreen />
+        </div></IframeScrollGuard>
+        <div className="container presentation-fallback"><a href="https://sway.cloud.microsoft/s/806b4lPhCO6Xcruf" target="_blank" rel="noreferrer">Open the presentation in a new window <Arrow /></a></div>
       </section>
       <section className="story-section">
         <div className="container story-grid">
@@ -219,7 +225,7 @@ function Home() {
         <div className="container study-feature-grid">
           <div>
             <p className="eyebrow">UTEP Global Humanities Study Abroad</p>
-            <h2>The city becomes the classroom.</h2>
+            <h2>The City becomes a classroom</h2>
             <p className="study-lede">Study Abroad is the premiere activity of the Global Humanities Program at the University of Texas at El Paso. Immersion in the physical environment of Roman history, art, and culture helps students understand the importance of context and place in the evolution of world cultures.</p>
             <p>In Rome and selected Italian cities, students use all their talents and senses, apply hands-on skills, and navigate real-world scenarios while developing powerful interactive resources. Working alongside faculty, they research and publish on Layers of Rome for educators and tourists visiting Rome and Italy.</p>
             <Link className="button primary" to="/study-abroad/info">Explore study abroad <Arrow /></Link>
@@ -230,13 +236,6 @@ function Home() {
             <div><dt>06</dt><dd><strong>Credit hours</strong><span>Up to six credits in Humanities, History, Film, Art, and Political Science</span></dd></div>
           </dl>
         </div>
-      </section>
-      <section className="presentation-section">
-        <div className="container presentation-heading"><div><p className="eyebrow">Layers of Rome presentation</p><h2>Discover the program.</h2></div><p>Explore the people, places, and educational work behind Layers of Rome in this interactive presentation.</p></div>
-        <IframeScrollGuard><div className="container presentation-frame">
-          <iframe title="Layers of Rome interactive presentation" src="https://sway.cloud.microsoft/s/806b4lPhCO6Xcruf/embed" sandbox="allow-forms allow-modals allow-orientation-lock allow-popups allow-same-origin allow-scripts" scrolling="no" loading="lazy" allowFullScreen />
-        </div></IframeScrollGuard>
-        <div className="container presentation-fallback"><a href="https://sway.cloud.microsoft/s/806b4lPhCO6Xcruf" target="_blank" rel="noreferrer">Open the presentation in a new window <Arrow /></a></div>
       </section>
       <section className="pathways">
         <div className="container"><div className="section-heading"><p className="eyebrow">Choose a path</p><h2>Begin your exploration</h2></div>
