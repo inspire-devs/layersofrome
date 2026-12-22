@@ -3,14 +3,14 @@ export type PageData = {
   title: string
   eyebrow: string
   intro: string
-  sections: { title: string; body: string; items?: string[] }[]
+  sections: { title: string; intro?: string; body: string | string[]; items?: string[] }[]
 }
 
 export const navigation: NavItem[] = [
   { label: 'Home', to: '/' },
   {
-    label: 'About Us', to: '/about-us/ronald-weber', children: [
-      { label: 'Dr. Ronald J. Weber', to: '/about-us/ronald-weber' },
+    label: 'About Us', to: '/about-us', children: [
+      { label: 'Dr. Ronald Weber', to: '/about-us/ronald-weber' },
       { label: 'John De Frank', to: '/about-us/john-de-frank' },
       { label: 'Contributing Faculty & Staff', to: '/about-us/contributing-faculty-staff' },
     ],
@@ -40,30 +40,67 @@ export const navigation: NavItem[] = [
   { label: 'Roman Timeline', to: '/roman-timeline' },
 ]
 
+const ronaldWeber = {
+  title: 'Dr. Ronald Weber',
+  eyebrow: 'Institute Directors',
+  intro: 'Director of the Humanities Program & the Master of Arts in Interdisciplinary Studies Program at The University of Texas at El Paso',
+  sections: [
+    {
+      title: 'Teaching and research',
+      body: 'Associate Professor of Ancient History and Humanities, I currently serve as the interim chair of the Philosophy Department and Director of the Global Humanities Program at the University of Texas at El Paso. My research interests focus on the history of ancient Rome, and I teach courses on ancient Rome, Greece, the Middle East and the impact of classical Roman culture in the United States. I have researched and published on the great Italian families of late antiquity.',
+    },
+    {
+      title: 'Rome as a classroom',
+      body: 'Since 2002, I have led a yearly two-week study abroad trip to Rome and central Italy. An article on my successes and pedagogies when leading students on study abroad trips are forthcoming in Interdisciplinary Humanities. My current research focuses on the history and evolution of the city of Rome and its place as a center of world culture. I am nearing completion of a chapter on Lady Elizabeth Foster, Duchess of Devonshire, and her sponsorship of excavations in the Roman Forum for the book With Italy as their Muse: British Women Travelers in the Long Nineteenth Century, 1815-1918.',
+    },
+    {
+      title: 'Scholarship and publishing',
+      body: 'As Executive Editor of Interdisciplinary Humanities, the journal of the Humanities Education and Research Association, I oversee the financial aspects and review submissions for three issues each year. I have written about the Roman family Caeionius in "Albinus: The Living Memory of a Fifth Century Personality" in the journal Historia and published work on the Roman historian, Livy, in Collection Latomus Studies in Latin Literature and Roman History. Among my publications in the scholarship of teaching and developing core texts are “A Search for Order in the Cosmos: Using Plato’s Symposium to Examine Herodotus,” “Young Marco Polo: The Long Term Effects of Study Abroad,” and "Core Text: Reading Nafisi in El Paso".',
+    },
+    {
+      title: 'The Layers of Rome and teaching',
+      body: 'In 2015 I was awarded a grant from the National Endowment for the Humanities to serve as Co-Director of a Summer Institute for Teachers/Scholars on the significance of the Monuments of Rome in English Culture. The website, The Layers of Rome, which was created during this Institute, now operates as an expanding, open access resource promoting materials for teachers and scholars interested in ancient Rome. The site provides institute participants and my current students with a platform to display their research and pedagogies for teaching Rome.  From 1997 to 2002, I also served as a Distinguished Fellow of the Center for Excellence in Teaching and Learning at the University of Texas, El Paso. In 2007, I published in the Journal of the Scholarship of Teaching and Learning the article “Creating the Teaching Professor: Guiding Graduate Students to Become Effective Teachers”. I continue to be active in the development of improved teaching methods as a regular reader and proposal evaluator for JoSTL.',
+    },
+  ],
+} satisfies PageData
+
+const johnDeFrank = {
+  title: 'John De Frank',
+  eyebrow: 'Institute Directors',
+  intro: 'Co-Faculty & Media Director of Layers of Rome\nHumanities Program adjunct lecturer and admin.\nThe University of Texas at El Paso',
+  sections: [
+    {
+      title: 'Border-based media practice',
+      body: 'John Leo De Frank resides on the border of U.S. /Mexico. His arenas include filmmaking, grant writing, producing, media education and journalism. He is the owner of a small business, De Frank Media, which produces commercials, online promo videos, short & feature documentaries & narrative films, academic media and journalism multimedia.',
+    },
+    {
+      title: 'Art, education, and Layers of Rome',
+      body: 'Mr. De Frank is Assistant Director of the Rubin Center for the Visual Arts, a contemporary art gallery and also a lecturer at the University of Texas at El Paso for the Global Humanities Program, teaching courses – Media & Social Justice and Social Justice & Film and Layers of Rome Study Abroad. Mr. De Frank is a co-faculty and Media Producer for the Layers of Rome Educational Resource and Study Abroad Program. As an educator, he has also been teaching in the community for non-profits and collectives, in media and citizen journalism.',
+    },
+    {
+      title: 'Community education',
+      body: 'In the arena of community building, Mr. De Frank is a member of Movimiento Hunab Ku, an artist collective made up of visual, multimedia, music producers as well as writers, poets and scholars. The collective\'s mission is to teach culture & heritage through art & entertainment to underserved communities & youth.',
+    },
+    {
+      title: 'A bi-national film festival',
+      body: 'Mr. De Frank is also the lead organizer of the Del Corazon Film Festival, a bi-national short film festival screening in both El Paso and Juarez. The film festival hosts independent amateur and professional filmmakers in the categories of documentary, narrative, music video, and animation.',
+    },
+  ],
+} satisfies PageData
+
 export const pages: Record<string, PageData> = {
-  '/about-us/ronald-weber': {
-    title: 'Dr. Ronald J. Weber', eyebrow: 'Institute Directors',
-    intro: 'Associate Professor of Ancient History and Humanities, Interim Chair of Philosophy, and Director of the Global Humanities Program at The University of Texas at El Paso.',
-    sections: [
-      { title: 'Academic leadership', body: 'Dr. Ronald Weber currently serves as Interim Chair of the Philosophy Department and Director of the Global Humanities Program at The University of Texas at El Paso. He is also identified with the directorship of the Humanities Program and the Master of Arts in Interdisciplinary Studies Program.' },
-      { title: 'Teaching and research', body: 'His research centers on ancient Rome. He teaches courses on ancient Rome, Greece, the Middle East, and the impact of classical Roman culture in the United States. He has researched and published on the great Italian families of late antiquity, while his current work examines the history and evolution of Rome and its place as a center of world culture.' },
-      { title: 'Rome as a classroom', body: 'Since 2002, Dr. Weber has led a yearly two-week study abroad trip to Rome and central Italy. An article on his successes and pedagogies in leading study abroad is forthcoming in Interdisciplinary Humanities. He is also nearing completion of a chapter on Lady Elizabeth Foster, Duchess of Devonshire, and her sponsorship of excavations in the Roman Forum for With Italy as Their Muse: British Women Travelers in the Long Nineteenth Century, 1815–1918.' },
-      { title: 'Scholarship and publishing', body: 'As Executive Editor of Interdisciplinary Humanities, the journal of the Humanities Education and Research Association, Dr. Weber oversees financial matters and reviews submissions for three issues each year. His scholarship includes “Albinus: The Living Memory of a Fifth Century Personality” in Historia and work on Livy in Collection Latomus Studies in Latin Literature and Roman History.' },
-      { title: 'Teaching through core texts', body: 'His publications on teaching and the development of core texts include “A Search for Order in the Cosmos: Using Plato’s Symposium to Examine Herodotus,” “Young Marco Polo: The Long Term Effects of Study Abroad,” and “Core Text: Reading Nafisi in El Paso.”' },
-      { title: 'The Layers of Rome', body: 'In 2015, Dr. Weber received a National Endowment for the Humanities grant to serve as Co-Director of a Summer Institute for Teachers and Scholars on the significance of The Monuments of Rome in English Culture. Created during the institute, The Layers of Rome now operates as an expanding open-access resource for teachers and scholars interested in ancient Rome, and as a platform where institute participants and current students can share their research and teaching methods.' },
-      { title: 'A commitment to teaching', body: 'From 1997 to 2002, Dr. Weber served as a Distinguished Fellow of UTEP’s Center for Excellence in Teaching and Learning. In 2007, the Journal of the Scholarship of Teaching and Learning published his article “Creating the Teaching Professor: Guiding Graduate Students to Become Effective Teachers.” He remains active in improving teaching methods as a regular reader and proposal evaluator for JoSTL.' },
-    ],
+  '/about-us': {
+    title: 'About Us',
+    eyebrow: 'Layers of Rome',
+    intro: 'Meet the directors of the Layers of Rome study abroad program and educational resource.',
+    sections: [ronaldWeber, johnDeFrank].map(({ title, intro, sections }) => ({
+      title,
+      intro,
+      body: sections.map(({ body }) => body),
+    })),
   },
-  '/about-us/john-de-frank': {
-    title: 'John De Frank', eyebrow: 'Institute Directors',
-    intro: 'Co-Faculty and Media Director of Layers of Rome, Global Humanities adjunct lecturer and administrator, filmmaker, producer, journalist, and community educator at The University of Texas at El Paso.',
-    sections: [
-      { title: 'Border-based media practice', body: 'John Leo De Frank lives and works on the U.S.–Mexico border. His practice spans filmmaking, grant writing, producing, media education, and journalism. He owns De Frank Media, a small business producing commercials, online promotional videos, short and feature documentaries, narrative films, academic media, and multimedia journalism.' },
-      { title: 'Art, education, and Layers of Rome', body: 'Mr. De Frank is Assistant Director of the Rubin Center for the Visual Arts, a contemporary art gallery, and a lecturer in UTEP’s Global Humanities Program. He teaches Media & Social Justice, Social Justice & Film, and Layers of Rome Study Abroad. He also serves as co-faculty and Media Producer for the Layers of Rome Educational Resource and Study Abroad Program.' },
-      { title: 'Community education', body: 'As an educator, Mr. De Frank teaches media and citizen journalism in the community through nonprofit organizations and collectives. He is a member of Movimiento Hunab Ku, an artist collective of visual and multimedia artists, music producers, writers, poets, and scholars. Its mission is to teach culture and heritage through art and entertainment to underserved communities and young people.' },
-      { title: 'A bi-national film festival', body: 'Mr. De Frank is lead organizer of the Del Corazon Film Festival, a bi-national short-film festival with screenings in El Paso and Ciudad Juárez. The festival welcomes independent amateur and professional filmmakers working in documentary, narrative, music video, and animation.' },
-    ],
-  },
+  '/about-us/ronald-weber': ronaldWeber,
+  '/about-us/john-de-frank': johnDeFrank,
   '/about-us/contributing-faculty-staff': {
     title: 'Contributing Faculty & Staff', eyebrow: 'About Us',
     intro: 'Layers of Rome is built through the work of faculty, educators, students, media makers, and community partners.',

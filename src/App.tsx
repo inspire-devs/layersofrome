@@ -170,7 +170,12 @@ function StandardPage({ data }: { data: PageData }) {
           {data.sections.map((section, index) => (
             <section key={section.title} className="content-section">
               <span className="section-number">{String(index + 1).padStart(2, '0')}</span>
-              <div><h2>{section.title}</h2><p>{section.body}</p>
+              <div>
+                <h2>{section.title}</h2>
+                {section.intro && <p className="section-intro">{section.intro}</p>}
+                {Array.isArray(section.body)
+                  ? section.body.map((paragraph) => <p key={paragraph}>{paragraph}</p>)
+                  : <p>{section.body}</p>}
                 {section.items && <ul>{section.items.map((item) => <li key={item}>{item}</li>)}</ul>}
               </div>
             </section>

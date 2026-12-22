@@ -127,7 +127,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .page-hero.has-photos::after { content: ''; position: absolute; z-index: 1; inset: 0; background: linear-gradient(90deg, rgba(42,22,9,.9), rgba(48,25,11,.58) 58%, rgba(48,25,11,.24)); pointer-events: none; }
 .hero-content { position: relative; z-index: 2; padding: 120px 0 70px; }
 .page-hero h1 { max-width: 900px; margin: 0; font: 500 clamp(54px, 8vw, 96px)/.92 var(--serif); letter-spacing: -.045em; }
-.lede { max-width: 640px; margin: 28px 0 0; color: #eadfd4; font: 500 21px/1.5 var(--serif); }
+.lede { max-width: 640px; margin: 28px 0 0; color: #eadfd4; font: 500 21px/1.5 var(--serif); white-space: pre-line; }
 .ruin-shape { position: absolute; inset: 0 0 0 auto; width: 46%; opacity: .34; display: flex; gap: 5%; align-items: end; padding: 0 6%; }
 .ruin-shape i { flex: 1; height: 70%; border: 1px solid #d9b98d; border-bottom: 0; border-radius: 80px 80px 0 0; }
 .ruin-shape i:nth-child(2) { height: 87%; }
@@ -139,6 +139,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .section-number { color: var(--terracotta); font-size: 11px; letter-spacing: .1em; }
 .content-section h2 { margin: -8px 0 20px; font: 500 clamp(34px, 5vw, 52px)/1 var(--serif); color: var(--accent); letter-spacing: -.03em; }
 .content-section p, .content-section li { color: #584b42; font-size: 16px; line-height: 1.8; }
+.content-section .section-intro { color: var(--accent); font-weight: 600; white-space: pre-line; }
 .content-section ul { padding-left: 20px; }
 .lesson-index-page { padding-top: 34px; }
 .lesson-origin { display: grid; grid-template-columns: .8fr 1.2fr; gap: 10vw; padding: 0 0 90px; }
